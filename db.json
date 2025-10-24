@@ -1,0 +1,74 @@
+{
+  "resumes": [
+    {
+      "id": "e65c",
+      "personalDetails": {
+        "name": "Vasundhara G",
+        "jobTitle": "Front-End Developer",
+        "location": "Bangalore",
+        "email": "vasu@gmail.com",
+        "phoneNumber": "765435627",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "BTECH CSE",
+        "college": "GEC IDUKKI",
+        "university": "KTU",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "JOB",
+        "company": "COGNIZANT",
+        "location": "BANGALORE",
+        "duration": "2"
+      },
+      "skills": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap",
+        "Tailwind"
+      ],
+      "summary": "An enthusiastic Front-End Developer"
+    }
+  ],
+  "history": [
+    {
+      "id": "d8c9",
+      "personalDetails": {
+        "name": "Vasundhara G",
+        "jobTitle": "Front-End Developer",
+        "location": "Bangalore",
+        "email": "vasu@gmail.com",
+        "phoneNumber": "765435627",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "BTECH CSE",
+        "college": "GEC IDUKKI",
+        "university": "KTU",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "JOB",
+        "company": "COGNIZANT",
+        "location": "BANGALORE",
+        "duration": "2"
+      },
+      "skills": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap",
+        "Tailwind"
+      ],
+      "summary": "An enthusiastic Front-End Developer"
+    }
+  ]
+}
